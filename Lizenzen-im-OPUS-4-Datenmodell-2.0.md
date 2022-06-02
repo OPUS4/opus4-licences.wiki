@@ -16,9 +16,10 @@ Die Lizenzen werden als Teil der Master-Daten in SQL ausgeliefert und bei der In
 1. Lokale Lizenzen hinzufügen
 1. Lokale Lizenzen editieren
 1. Lokale Lizenzen löschen (wenn nicht mit Dokumenten verknüpft)
-1. Standard-Lizenzen editieren
+1. Felder von Standard-Lizenzen editieren
 1. Default-Lizenz-Sprache für Export, OAI
 1. Formular zum Editieren einer Lizenz in mehreren Sprachen
+1. Dokumente können mit mehreren Lizenzen verknüpft werden
 
 ### Entwicklung
 
