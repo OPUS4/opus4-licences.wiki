@@ -4,4 +4,27 @@ Bisher werden Lizenzen in der Tabelle `document_licences` gespeichert. Es könne
 
 Die Lizenzen werden als Teil der Master-Daten in SQL ausgeliefert und bei der Initialisierung der Datenbank importiert. 
 
-# Wie sollte Lizenzen in Zukunft gehandhabt werden?
+# Wie sollten Lizenzen in Zukunft gehandhabt werden?
+
+## Anforderungen
+
+### Nutzer
+
+1. Standard Lizenzen in Deutsch und Englisch
+1. Anzeige der Lizenzen in der WebUI Sprache (#9)
+1. Lizenzen können deaktiviert werden
+1. Lokale Lizenzen hinzufügen
+1. Lokale Lizenzen editieren
+1. Lokale Lizenzen löschen (wenn nicht mit Dokumenten verknüpft)
+1. Standard-Lizenzen editieren
+1. Default-Lizenz-Sprache für Export, OAI
+1. Formular zum Editieren einer Lizenz in mehreren Sprachen
+
+### Entwicklung
+
+1. Aktualisierung der Standard-Lizenzen ohne Update-Skript
+1. Standard-Lizenzen nicht als SQL ausliefern
+1. Auslagerung der Standard-Lizenzen nach **opus4-licences**
+1. Verhalten von `Opus\Licence` unverändert für Export, OAI
+1. Namespace für Übersetzungen von Lizenzen
+1. Vereinfachung der Datenbanktabelle für Lizenzen
